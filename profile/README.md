@@ -1,6 +1,6 @@
 # Quectel-SR
 
-Quectel short-range software and SDK repositories.
+Quectel i.MX software and SDK repositories.
 
 ## Disclaimer
 
