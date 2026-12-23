@@ -4,10 +4,10 @@ Quectel i.MX software and SDK repositories.
 
 ## Project Highlight
 
-### i.MX93
-The i.MX93 project provides a BSP and software integration for the Quectel SRG093X and SRG093XW modules, based on NXP Linux 6.6.52-2.2.1.
+### i.MX 93
+The i.MX 93 project provides a BSP and software integration for the Quectel SRG093X and SRG093XW modules, based on NXP Linux 6.6.52-2.2.1.
 It includes board support for U-Boot, Linux, Yocto layers, device tree configurations, peripheral drivers, system images, SWUpdate, and secure boot.
-For detailed usage, configuration, and development instructions, click [i.MX93 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx93/user-guide.md).
+For detailed usage, configuration, and development instructions, click [i.MX 93 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx93/user-guide.md).
 
 ## Disclaimer
 
