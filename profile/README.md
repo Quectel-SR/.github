@@ -43,9 +43,11 @@ sources/meta-quectel-<platform>/scripts/build.sh <module> -j 8
 | `<platform>` | i.MX platform | i.MX 平台 | `imx93` |
 | `<module>` | Quectel module | Quectel 模组 | `srg093x` / `srg093xw` |
 
-For technical support, contact your Quectel FAE.
+### Community and Support | 社区与支持
 
-如需技术支持，请联系 Quectel FAE。
+Visit the [Quectel i.MX Developer Zone](https://forumschinese.quectel.com/c/97-category/97) on the Quectel Forums to discuss SDK usage, system build and flashing, and driver and peripheral debugging, or to share feedback on products and documentation. You can also contact your Quectel FAE for technical support.
+
+欢迎访问移远官方社区的 [Quectel i.MX 开发专区](https://forumschinese.quectel.com/c/97-category/97)，交流 SDK 使用、系统编译烧录、驱动与外设调试等技术问题，或反馈对产品和文档的建议。如需技术支持，也可以联系 Quectel FAE。
 
 ## Project Highlight
 
