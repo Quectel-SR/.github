@@ -58,23 +58,14 @@ Visit the [Quectel i.MX Developer Zone](https://forumschinese.quectel.com/c/97-c
 
 ## Project Highlight
 
-### i.MX 91
-The Quectel SRG091X and SRG091XW projects are modules based on the NXP i.MX 91 processor platform. They come with a Linux Board Support Package (BSP) built on NXP i.MX Linux BSP 6.6.52-2.2.1 (Yocto Project 5.0 Scarthgap).
+### i.MX 91 / i.MX 93
+The Quectel SRG091X/SRG093X and SRG091XW/SRG093XW projects are modules based on the NXP i.MX 91/i.MX 93 processor platform. They come with a Linux Board Support Package (BSP) built on NXP i.MX Linux BSP 6.6.52-2.2.1 (Yocto Project 5.0 Scarthgap).
 The Quectel platform layer adds U-Boot and Linux kernel board support, device trees, peripheral drivers, image recipes, and build scripts on top of the NXP baseline. It also supports system updates with SWUpdate.
-For host setup, build, and flashing instructions, see the [i.MX 91 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx91/Quectel_i.MX91_Series_User_Guide_EN.md).
+For host setup, build, and flashing instructions, see the [i.MX 91 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx91/Quectel_i.MX91_Series_User_Guide_EN.md)/ [i.MX 93 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx93/Quectel_i.MX93_Series_User_Guide_EN.md).
 
-Quectel SRG091X 和 SRG091XW 项目为基于 NXP i.MX 91 芯片平台的模组，配套提供 Linux 板级支持包（Board Support Package，BSP），软件基线为 NXP i.MX Linux BSP 6.6.52-2.2.1（Yocto Project 5.0 Scarthgap）。
+Quectel SRG091X/SRG093X 和 SRG091XW/SRG093XW 项目为基于 NXP i.MX 91/i.MX 93芯片平台的模组，配套提供 Linux 板级支持包（Board Support Package，BSP），软件基线为 NXP i.MX Linux BSP 6.6.52-2.2.1（Yocto Project 5.0 Scarthgap）。
 Quectel 平台层在 NXP 基线之上增加 U-Boot 和 Linux 内核的板级支持、设备树、外设驱动、镜像配方和编译脚本，并支持 SWUpdate 系统升级。
-有关编译环境配置、镜像编译和烧录的说明，请参阅 [i.MX 91 用户指南](https://github.com/Quectel-SR/imx-document/blob/main/imx91/Quectel_i.MX91_Series_User_Guide_CN.md)。
-
-### i.MX 93
-The Quectel SRG093X and SRG093XW projects are modules based on the NXP i.MX 93 processor platform. They come with a Linux Board Support Package (BSP) built on NXP i.MX Linux BSP 6.6.52-2.2.1 (Yocto Project 5.0 Scarthgap).
-The Quectel platform layer adds U-Boot and Linux kernel board support, device trees, peripheral drivers, image recipes, and build scripts on top of the NXP baseline. It also supports system updates with SWUpdate and optional secure boot.
-For host setup, build, and flashing instructions, see the [i.MX 93 User Guide](https://github.com/Quectel-SR/imx-document/blob/main/imx93/Quectel_i.MX93_Series_User_Guide_EN.md).
-
-Quectel SRG093X 和 SRG093XW 项目为基于 NXP i.MX 93 芯片平台的模组，配套提供 Linux 板级支持包（Board Support Package，BSP），软件基线为 NXP i.MX Linux BSP 6.6.52-2.2.1（Yocto Project 5.0 Scarthgap）。
-Quectel 平台层在 NXP 基线之上增加 U-Boot 和 Linux 内核的板级支持、设备树、外设驱动、镜像配方和编译脚本，并支持 SWUpdate 系统升级和可选的安全启动。
-有关编译环境配置、镜像编译和烧录的说明，请参阅 [i.MX 93 用户指南](https://github.com/Quectel-SR/imx-document/blob/main/imx93/Quectel_i.MX93_Series_User_Guide_CN.md)。
+有关编译环境配置、镜像编译和烧录的说明，请参阅 [i.MX 91 用户指南](https://github.com/Quectel-SR/imx-document/blob/main/imx91/Quectel_i.MX91_Series_User_Guide_CN.md)/ [i.MX 93 用户指南](https://github.com/Quectel-SR/imx-document/blob/main/imx93/Quectel_i.MX93_Series_User_Guide_CN.md)。
 
 ## Software Architecture | 软件架构
 
