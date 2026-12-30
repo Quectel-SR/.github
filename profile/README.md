@@ -13,7 +13,7 @@ Quectel-SR 用于发布 Quectel i.MX 模组的公开软件，为开发者提供�
 | Repository | Description | 说明 |
 |---|---|---|
 | [quectel-manifest](https://github.com/Quectel-SR/quectel-manifest) | Entry point. Fetches the NXP baseline and the Quectel platform layer with `repo` | 源码入口，通过 `repo` 获取 NXP 基线和 Quectel 平台层 |
-| [imx-document](https://github.com/Quectel-SR/imx-document) | User guides in English and Chinese | 中英文用户指南 |
+| [imx-document](https://github.com/Quectel-SR/imx-document) | [User guides in English and Chinese](https://github.com/Quectel-SR/imx-document/blob/main/README.md) | [中英文用户指南](https://github.com/Quectel-SR/imx-document/blob/main/README.md) |
 
 ### Supported Modules | 支持的模组
 
